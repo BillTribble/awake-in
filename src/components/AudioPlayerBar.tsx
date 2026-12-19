@@ -115,7 +115,7 @@ export const AudioPlayerBar: React.FC = () => {
                 {audioSourceType === 'local'
                   ? 'Local audio'
                   : audioSourceType === 'remote'
-                  ? 'GitHub release mirror'
+                  ? 'Cloud audio stream'
                   : 'Original stream'}
               </div>
             </div>
